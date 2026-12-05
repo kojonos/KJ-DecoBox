@@ -1,0 +1,38 @@
+{
+    "name": "kojonos/kj-decobox",
+    "description": "Manage, organize and safely store custom CSS and LESS directly in the Flarum administration panel.",
+    "type": "flarum-extension",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Kojonos\\DecoBox\\": "src/"
+        }
+    },
+    "extra": {
+        "flarum-extension": {
+            "title": "ᴋᴊ DecoBox",
+            "category": "theme",
+            "icon": {
+                "name": "fas fa-box-open"
+            }
+        }
+    },
+    "require": {
+        "flarum/core": "~2.0.2"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "keywords": [
+        "flarum",
+        "extension",
+        "css",
+        "less",
+        "design",
+        "customization"
+    ],
+    "authors": [
+        {
+            "name": "Kojonos"
+        }
+    ]
+}

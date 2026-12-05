@@ -1,0 +1,25 @@
+decobox:
+  admin:
+    title: DekoBox
+    description: Verwalte die individuellen Stylesheets deines Forums.
+    forum_design: Forum Design
+    media_design: Media Design
+    dark_mode: Dark Mode
+    storage: Ablage
+    save: Änderungen speichern
+    loading: CSS-Datei wird geladen ...
+    no_file: Keine Datei geladen.
+    saved: CSS erfolgreich gespeichert.
+    load_error: Die CSS-Datei konnte nicht geladen werden.
+    save_error: Die CSS-Datei konnte nicht gespeichert werden.
+    errors:
+      invalid_file: Ungültige Datei.
+      invalid_css: Ungültiger CSS-Inhalt.
+      data_uri: "data-uri() ist nicht erlaubt."
+      lock_failed: Datei konnte nicht gesperrt werden.
+      file_changed: Die Datei wurde zwischenzeitlich geändert. Bitte neu laden.
+      temp_failed: Temporäre Datei konnte nicht geschrieben werden.
+      backup_failed: Sicherung konnte nicht erstellt werden.
+      write_failed: CSS-Datei konnte nicht ersetzt werden.
+      source_missing: CSS-Quelle konnte nicht gefunden werden.
+      restore_failed: Automatische Wiederherstellung fehlgeschlagen.
